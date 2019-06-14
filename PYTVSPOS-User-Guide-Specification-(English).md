@@ -39,7 +39,7 @@ or
 ```
 # (MainNet)
 >>> m_wrapper = pv.create_api_wrapper('http://<full node ip>:9122')
->>> chain = pv.Chain(chain_name='mainnet', chain_id=';', address_version=5, api_wrapper= m_wrapper)
+>>> chain = pv.Chain(chain_name='mainnet', chain_id=';', address_version=29, api_wrapper= m_wrapper)
 ```
 ### Chain related statement
 - Look up current block height of the chain:
