@@ -37,8 +37,8 @@ Type "help", "copyright", "credits" or "license" for more information.
 或者
 ````
 # (主网)
->>> m_wrapper = pv.create_api_wrapper('http://<full node ip>:9922')
->>> chain = pv.Chain(chain_name='mainnet', chain_id='M', address_version=5, api_wrapper= m_wrapper)
+>>> m_wrapper = pv.create_api_wrapper('http://<full node ip>:9122')
+>>> chain = pv.Chain(chain_name='mainnet', chain_id=';', address_version=29, api_wrapper= m_wrapper)
 ````
 ### 链相关的函数
 - 查询当前链上的区块高度：
