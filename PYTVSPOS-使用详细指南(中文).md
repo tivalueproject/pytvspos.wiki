@@ -1,4 +1,4 @@
-# 启动V Systems Python客户端
+# 启动TVSPOS Python客户端
 ## 第一步: 准备
 在您的主机上安装Python和PIP，本项目支持在Python 2.7和3上运行。本文档以Python 3.6为例。
 ````
