@@ -170,7 +170,7 @@ Time: 2019-06-14 15:27:29
 The sender address is hidden in public key in proofs. To show the sender from response,
 ````
 >>> sender_public_key = base58.b58decode(resp['proofs'][0]['publicKey'])
->>> sender_address = ts_chain.public_key_to_address(sender_public_key)
+>>> sender_address = chain.public_key_to_address(sender_public_key)
 >>> print("From: {}".format(sender_address))
 tvBu4ZGF46wgSt7KtBPR1oZ7c35MVRXTS2x
 ````
