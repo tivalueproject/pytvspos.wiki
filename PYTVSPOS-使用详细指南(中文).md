@@ -71,7 +71,7 @@ Time: 2019-06-14 15:00:09
 发送者的地址其实是隐藏在proofs里的public key的，如果需要转换成地址：
 ````
 >>> sender_public_key = base58.b58decode(resp['proofs'][0]['publicKey'])
->>> sender_address = ts_chain.public_key_to_address(sender_public_key)
+>>> sender_address = chain.public_key_to_address(sender_public_key)
 >>> print("From: {}".format(sender_address))
 tvBu4ZGF46wgSt7KtBPR1oZ7c35MVRXTS2x
 ````
